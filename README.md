@@ -45,5 +45,4 @@ Clonar el repositorio:
 
 ```bash
 
-git clone 
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/3smer4ld4/API
