@@ -48,19 +48,19 @@ Clonar el repositorio:
 git clone https://github.com/3smer4ld4/API
 ```
 
-##Entrar al proyecto:
+## Entrar al proyecto:
 
 ```
 cd La_Wena_Mesa_API
 ```
 
-##Instalar las dependencias:
+## Instalar las dependencias:
 
 ```
 composer install
 ```
 
-##Copiar el archivo de configuración:
+## Copiar el archivo de configuración:
 
 ```
 cp .env.example .env
@@ -68,13 +68,13 @@ cp .env.example .env
 
 En Windows también se puede copiar manualmente .env.example y renombrarlo como .env.
 
-##Generar la clave de la aplicación:
+## Generar la clave de la aplicación:
 
 ```
 php artisan key:generate
 ```
 
-##Configuración de la base de datos
+## Configuración de la base de datos
 
 Crear una base de datos MySQL llamada:
 
@@ -82,7 +82,7 @@ Crear una base de datos MySQL llamada:
 la_buena_mesa
 ```
 
-##Configurar el archivo .env:
+## Configurar el archivo .env:
 
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
@@ -91,15 +91,15 @@ DB_DATABASE=la_buena_mesa
 DB_USERNAME=root
 DB_PASSWORD=tu_contraseña
 
-##Ejecutar las migraciones:
+## Ejecutar las migraciones:
 
 ```
 php artisan migrate
 ```
 
-##Ejecutar el proyecto
+## Ejecutar el proyecto
 
-##Iniciar el servidor de Laravel:
+## Iniciar el servidor de Laravel:
 
 ```
 php artisan serve
@@ -108,3 +108,12 @@ php artisan serve
 Por defecto estará disponible en:
 
 http://127.0.0.1:8000
+
+## Seeders
+
+El proyecto incluye un seeder con datos de ejemplo para facilitar las pruebas.
+
+Para ejecutar los seeders:
+
+```bash
+php artisan db:seed
